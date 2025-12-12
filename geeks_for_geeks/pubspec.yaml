@@ -1,0 +1,16 @@
+name: geeks_for_geeks
+description: A local package for HelloWorld project
+version: 0.0.1
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.4
+  web3dart: ^2.6.3
+  http: ^1.6.0
+  web_socket_channel: ^2.2.0
+
+flutter:
+  uses-material-design: true
